@@ -18,7 +18,7 @@
             color: "cyan",
             status: "active",
             provider: "CT Internacional / Intcomex (VECTEC)",
-            description: "Catálogo mayorista oficial de hardware, procesadores, tarjetas de video, almacenamiento y ensambles.",
+            description: "Catálogo oficial de hardware, procesadores, tarjetas de video, almacenamiento y ensambles con precio directo MXN.",
             categories: [
                 { name: "Todos los Componentes", icon: "fa-layer-group", filter: "" },
                 { name: "Procesadores", icon: "fa-microchip", filter: "procesadores" },
