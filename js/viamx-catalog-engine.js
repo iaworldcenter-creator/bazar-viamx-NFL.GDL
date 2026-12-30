@@ -159,7 +159,7 @@
         const category = rawItem.categoria || rawItem.c || rawItem.category || dept.name;
         const brand = rawItem.marca || rawItem.m || (deptKey === "tecnologia" ? "VECTEC" : "Vía MX");
         const pricePub = parseFloat(rawItem.precio_publico || rawItem.precio || rawItem.p || rawItem.price || 0);
-        const priceWholesale = parseFloat(rawItem.precio_mayoreo || rawItem.precio_mayoreo_calc || (pricePub * 0.9));
+        const priceWholesale = pricePub;
         const image = rawItem.imagen || rawItem.img || rawItem.image || "assets/img/mascota_tigre_thumb.webp";
         const unit = rawItem.unidad || (deptKey === "consumo" && title.toLowerCase().includes("kg") ? "kg" : "pza");
 
@@ -214,7 +214,7 @@
                     titulo: "Revista Semanario de Información y Análisis",
                     categoria: "Revistas de Análisis",
                     precio_publico: 65.0,
-                    precio_mayoreo: 48.0,
+                    precio_mayoreo: 65.0,
                     peso_kg: 0.22,
                     unidad: "pza",
                     proveedor_origen: "Distribuidora Editorial Alfa"
@@ -225,7 +225,7 @@
                     titulo: "Colección Científica Divulgativa Ilustrada",
                     categoria: "Libros Bestsellers",
                     precio_publico: 245.0,
-                    precio_mayoreo: 180.0,
+                    precio_mayoreo: 245.0,
                     peso_kg: 0.55,
                     unidad: "pza",
                     proveedor_origen: "Distribuidora Editorial Alfa"
@@ -239,7 +239,7 @@
                     titulo: "Café de Altura Tueste Medio Artesanal Grano 1 Kg",
                     categoria: "Café Gourmet",
                     precio_publico: 320.0,
-                    precio_mayoreo: 240.0,
+                    precio_mayoreo: 320.0,
                     peso_kg: 1.0,
                     unidad: "kg",
                     proveedor_origen: "Cooperativa Sierra de Tapalpa"
@@ -250,7 +250,7 @@
                     titulo: "Mix Energético de Semillas y Arándanos 500g",
                     categoria: "Snacks & Semillas",
                     precio_publico: 110.0,
-                    precio_mayoreo: 82.0,
+                    precio_mayoreo: 110.0,
                     peso_kg: 0.5,
                     unidad: "pza",
                     proveedor_origen: "Cooperativa Sierra de Tapalpa"
@@ -264,7 +264,7 @@
                     titulo: "Rotomartillo SDS-Plus 780W con Maletín Industrial",
                     categoria: "Herramientas Eléctricas",
                     precio_publico: 3499.0,
-                    precio_mayoreo: 2890.0,
+                    precio_mayoreo: 3499.0,
                     peso_kg: 11.5,
                     requiere_flete_especial: true,
                     unidad: "pza",
@@ -276,7 +276,7 @@
                     titulo: "Kit de 4 Focos LED RGB Wi-Fi Domótica 10W",
                     categoria: "Smart Home & Iluminación",
                     precio_publico: 480.0,
-                    precio_mayoreo: 360.0,
+                    precio_mayoreo: 480.0,
                     peso_kg: 0.4,
                     requiere_flete_especial: false,
                     unidad: "pza",
